@@ -149,7 +149,7 @@ Fitur - fitur yang terdapat dalam game ini antara lain:
 ## 2. Technical Overview
 ### 2.1 Target System Requirements
 <b>Platform/OS :</b> Android 4.1 API level 16 <br>
-<b>RAM &emsp;&emsp;&emsp;&ensp;:</b> 1GB
+<b>RAM &emsp;&emsp;&emsp;&ensp;:</b> 2GB
 
 ### 2.2 Tools Used
 <table border="1">
@@ -171,12 +171,12 @@ Fitur - fitur yang terdapat dalam game ini antara lain:
 <tr>
   <td>Programmer</td>
   <td>Microsoft Visual Studio</td>
-  <td>2019</td>
+  <td>Ver 2019</td>
  </tr>
 </table>
 
 ### 2.3 Engines & Middleware
-Game ini akan dibuat menggunakan Unity 2D game engine, seluruh komponen dalam game ini ditampilkan pada UI Panel dan digenerate menggunakan script dan prefabs
+Game ini akan dibuat menggunakan Unity 2D game engine dan script yang digunakan dalam game dibuat menggunakan programming software Microsoft Visual Studio 2019
 
 ### 2.4 File Format
 <table border="1">
