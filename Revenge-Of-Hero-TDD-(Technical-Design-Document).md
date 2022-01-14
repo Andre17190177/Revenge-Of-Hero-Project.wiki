@@ -238,7 +238,7 @@ Script Enemy Patrol akan digunakan untuk mengatur pergerakan musuh saat berpatro
 ![NO](https://user-images.githubusercontent.com/89960244/149553753-2c093e23-a40b-4fce-98c2-774f25bc50fe.jpg)
 
 ## 5. Administrative Data
-### 5.1 Google Firebase
+### 5.1 Google Drive
 <table border="1">
  <tr>
   <th>Item</th>
@@ -247,12 +247,12 @@ Script Enemy Patrol akan digunakan untuk mengatur pergerakan musuh saat berpatro
  </tr>
  <tr>
   <td>Domain name</td>
-  <td>firebase.google.com</td>
+  <td>https://drive.google.com/drive/folders/0AEJZbFZLrUG9Uk9PVA</td>
   <td></td>
  </tr>
  <tr>
   <td>Username</td>
-  <td>andreas1439setiawan@gmail.com</td>
+  <td>*********</td>
   <td></td>
  </tr>
  <tr>
@@ -271,7 +271,7 @@ Script Enemy Patrol akan digunakan untuk mengatur pergerakan musuh saat berpatro
  </tr>
  <tr>
   <td>Domain name</td>
-  <td>github.com</td>
+  <td>https://github.com/Andre17190177/Revenge-Of-Hero-Project</td>
   <td></td>
  </tr>
  <tr>
@@ -282,20 +282,6 @@ Script Enemy Patrol akan digunakan untuk mengatur pergerakan musuh saat berpatro
  <tr>
   <td>Password</td>
   <td>*********</td>
-  <td></td>
- </tr>
-</table>
-
-### 5.3 Storage Bucket
-<table border="1">
- <tr>
-  <th>Item</th>
-  <th>Value</th>
-  <th>Note</th>
- </tr>
- <tr>
-  <td>Domain name</td>
-  <td>dilo---incremental-game-9819d.appspot.com</td>
   <td></td>
  </tr>
 </table>
