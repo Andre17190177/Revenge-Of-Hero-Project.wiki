@@ -121,7 +121,7 @@
 <a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#3-technical-feature">3. Technical Feature</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Revenge-Of-Hero-Project/wiki/Revenge-Of-Hero-TDD-(Technical-Design-Document)#31-character-movement">3.1 Character Movement</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Revenge-Of-Hero-Project/wiki/Revenge-Of-Hero-TDD-(Technical-Design-Document)#32-combo-attack">3.2 Combo Attack</a><br>
-&emsp;<a href="https://github.com/Andre17190177/Revenge-Of-Hero-Project/wiki/Revenge-Of-Hero-TDD-(Technical-Design-Document)#32-combo-attack">3.3 Enemy</a><br>
+&emsp;<a href="https://github.com/Andre17190177/Revenge-Of-Hero-Project/wiki/Revenge-Of-Hero-TDD-(Technical-Design-Document)#33-enemy">3.3 Enemy</a><br>
 <a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#4-technical-design">4. Technical Design</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#41-class-diagram">4.1 Class Diagram</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#42-activity-diagram">4.2 Activity Diagram</a><br>
