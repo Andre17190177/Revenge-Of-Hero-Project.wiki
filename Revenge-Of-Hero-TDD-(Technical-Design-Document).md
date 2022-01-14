@@ -7,16 +7,17 @@
   <th>Changes</th>
  </tr>
  <tr>
-  <td>09-09-2021</td>
-  <td>0.0</td>
+  <td>15-11-2021</td>
+  <td>1.0</td>
   <td>Andreas Setiawan</td>
   <td>Initial Document</td>
  </tr>
  <tr>
   <td>30-09-2021</td>
-  <td>0.1</td>
+  <td>1.1</td>
   <td>Andreas Setiawan</td>
-  <td>Penambahan fitur save/load user progress (local)</td>
+  <td>Add Character Movement <br></td>
+      Add Combo Attack <br>
  </tr>
  <tr>
   <td>1-10-2021</td>
