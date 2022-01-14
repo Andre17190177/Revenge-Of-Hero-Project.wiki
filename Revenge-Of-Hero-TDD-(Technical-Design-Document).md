@@ -211,18 +211,24 @@ Game ini akan dibuat menggunakan Unity 2D game engine dan script yang digunakan 
 </table>
 
 ## 3. Technical Feature
-### 3.1 Gold bertambah setiap detik dan setiap klik
-Gold yang player dapatkan bertambah setiap detik dan setiap klik <br><br>
-<b>3.1.1 Implementation 1 - Collect Per Second & Collect by Tap</b> <br>
-Membuat script dengan fungsi menambahkan gold setiap detik dan menambahkan gold setiap klik <br><br>
+### 3.1 Character Movement
+Membuat karakter dapat bergerak ke kiri dan ke kanan, serta melompat <br><br>
+<b>3.1.1 Implementation 1 - Touch Control</b> <br>
+Membuat script Touch Control untuk menggerakan karakter menggunakan joystick <br><br>
 <b>3.1.2 Selected Implementation</b> <br>
-Script dengan fungsi menambahkan gold tiap detik dan tiap klik akan digunakan untuk mengupdate jumlah gold yang dimiliki sesuai dengan waktu dan jumlah klik yang telah dilakukan
-### 3.2 Jumlah Gold bertambah sesuai dengan level jenis resource yang diupgrade
-Jumlah Gold yang player dapatkan setiap detik dan setiap klik dipengaruhi oleh jenis resource yang player upgrade dan akan terus meningkat sesuai dengan levelnya <br><br>
-<b>3.2.1 Implementation 1 - Resource Controller</b> <br>
-Membuat script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya output gold dikalikan dengan level resource <br><br>
+Script Touch Control akan digunakan untuk menggerakan karakter dengan input dari joystick. Script Touch Controll akan mengambil method dari script Character Controller 2D untuk mengatur physics dari pergerakan karakter seperti kecepatan berlari dan kekuatan lompatan
+### 3.2 Combo Attack
+Karakter akan melakukan Combo Attack sesuai dengan jumlah input yang diberikan oleh player pada Attack Button <br><br>
+<b>3.2.1 Implementation 1 - Player Attack</b> <br>
+Membuat script Player Atack yang berfungsi untuk memainkan animasi attack 1, 2, dan 3 sesuai dengan jumlah input yang diberikan oleh player pada Attack Button <br><br>
 <b>3.2.2 Selected Implementation</b> <br>
-Script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya output gold dikalikan dengan level resource akan digunakan untuk menambahkan gold sesuai dengan jenis resources yang diupgrade, yang nantinya akan ditambahkan ke dalam komponen resource prefabs yang ada
+Script Player Attack akan digunakan untuk mengimplementasikan combo attack dengan memanggil komponen animator ke dalamnya yang akan di trigger sesuai dengan jumlah input yang diberikan oleh player
+### 3.3 Enemy
+Enemy dapat berpatroli, menyerang player, dan mati saat healthnya sama dengan 0 <br><br>
+<b> 3.3.1 Implementation 1 - Enemy AI</b> <br>
+Membuat script yang dapat mengontrol pergerakan musuh, menyerang player, dan mematikan musuh saat healthnya sama dengan 0 <br><br>
+<b> 3.3.2 Selected Implementation</b> <br>
+Script Enemy Patrol akan digunakan untuk mengatur pergerakan musuh saat berpatroli, lalu script Enemy Attack akan digunakan untuk membuat musuh menyerang player saat player berada dalam jangkauannya, dan script Enemy Health akan digunakan untuk mongontrol jumlah health dari enemy
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
