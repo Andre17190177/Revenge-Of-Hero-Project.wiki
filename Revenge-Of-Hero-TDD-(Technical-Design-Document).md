@@ -287,14 +287,9 @@ Script Enemy Patrol akan digunakan untuk mengatur pergerakan musuh saat berpatro
 </table>
 
 ## 6. Reusable Codes
-### 6.1 Save/Load User Progress (Local & Cloud) Module
+### 6.1 Touch Control
 <b>6.1.1 Description</b><br>
-Modul ini digunakan untuk save dan load progress permainan dari user sehingga user bisa melanjutkan permainan tanpa perlu mengulang dari awal lagi. Data dari progress permainan user akan disimpan secara otomatis dalam penyimpanan lokal dan penyimpanan cloud. User bisa memilih untuk load game progress dari penyimpanan lokal maupun cloud. Modul ini terdiri dari beberapa buah class, yaitu :
- 
-* UserDataManager.cs
-* UserProgressData.cs
-* LoadingController.cs
-* AnalyticsManager.cs <br>
+Modul ini digunakan untuk mengontrol pergerakan karakter seperti berjalan ke kiri dan ke kanan, melompat, dan dash melalui input dari Joystick dan UI button yang ada. Modul ini menggunakan script tambahan yaitu Character Controller 2D untuk memberikan physics, logic, dan membalikan sprite karakter. <br>
 
 <b>6.1.2 How to Use</b><br>
 Tambahkan class UserProgressData ke dalam class UserDataManager sebagai atribut, lalu tambahkan class UserDataManager ke dalam class yang memerlukan penyimpanan maupun pemanggilan data. Kemudian panggil method yang diperlukan dari class UserDataManager. Tambahkan class LoadingController ke dalam game object pada scene Loading, kemudian asign button Load from Local dan Load from Cloud ke dalam script LoadingController.
