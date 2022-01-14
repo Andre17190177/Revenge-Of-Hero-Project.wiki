@@ -161,12 +161,17 @@ Fitur - fitur yang terdapat dalam game ini antara lain:
  <tr>
   <td>Programmer</td>
   <td>Android SDK Build Tool</td>
-  <td>Ver 28.0.3</td>
+  <td>Ver 30.0.2</td>
  </tr>
  <tr>
   <td>Programmer</td>
   <td>Unity</td>
-  <td>Ver 2018.3.3f1</td>
+  <td>Ver 2020.3.22f1</td>
+ </tr>
+<tr>
+  <td>Programmer</td>
+  <td>Microsoft Visual Studio</td>
+  <td>2019</td>
  </tr>
 </table>
 
