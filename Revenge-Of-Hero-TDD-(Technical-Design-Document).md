@@ -1,5 +1,5 @@
 ## Content Version History <br>
-<table border="1" width="100">
+<table border="1">
  <tr>
   <th>Time</th>
   <th>Version</th>
