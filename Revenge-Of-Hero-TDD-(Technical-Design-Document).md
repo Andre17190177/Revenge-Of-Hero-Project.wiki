@@ -232,7 +232,7 @@ Script Enemy Patrol akan digunakan untuk mengatur pergerakan musuh saat berpatro
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
-![Class Diagram](https://user-images.githubusercontent.com/89960244/136142285-8ef94ad5-45bd-4bed-97a7-8200a9601fb1.jpg)
+![Untitled](https://user-images.githubusercontent.com/89960244/149548685-6d088995-1e5b-447f-969e-71a94cb4c55d.jpg)
 
 ### 4.2 Activity Diagram
 ![Activity Diagram](https://user-images.githubusercontent.com/89960244/136023859-8ad61528-c31e-48ed-b571-b92350309ee9.jpg)
