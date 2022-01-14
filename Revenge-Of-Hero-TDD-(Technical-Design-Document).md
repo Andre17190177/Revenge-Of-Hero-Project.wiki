@@ -16,7 +16,7 @@
   <td>30-09-2021</td>
   <td>1.1</td>
   <td>Andreas Setiawan</td>
-  <td rowspan="2">Add Character Movement <br></td>
+  <td>Add Character Movement <br> test</td>
  </tr>
  <tr>
   <td>1-10-2021</td>
