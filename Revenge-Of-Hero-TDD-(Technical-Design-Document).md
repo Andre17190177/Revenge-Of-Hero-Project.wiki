@@ -235,7 +235,7 @@ Script Enemy Patrol akan digunakan untuk mengatur pergerakan musuh saat berpatro
 ![Untitled](https://user-images.githubusercontent.com/89960244/149548685-6d088995-1e5b-447f-969e-71a94cb4c55d.jpg)
 
 ### 4.2 Activity Diagram
-![Activity Diagram](https://user-images.githubusercontent.com/89960244/136023859-8ad61528-c31e-48ed-b571-b92350309ee9.jpg)
+![NO](https://user-images.githubusercontent.com/89960244/149553753-2c093e23-a40b-4fce-98c2-774f25bc50fe.jpg)
 
 ## 5. Administrative Data
 ### 5.1 Google Firebase
