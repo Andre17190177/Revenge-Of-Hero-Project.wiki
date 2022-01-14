@@ -13,16 +13,97 @@
   <td>Initial Document</td>
  </tr>
  <tr>
-  <td>30-09-2021</td>
+  <td>10-12-2021</td>
   <td>1.1</td>
   <td>Andreas Setiawan</td>
-  <td>Add Character Movement <br> test</td>
+  <td>Add Main Menu <br>
+      Add Prologue <br>
+      Add Character Movement <br> 
+      Add Combo Attack <br>
+      Add Enemy AI <br>
+      Add Health Bar & Mana Bar <br>
+      Add Parallax Background <br>
+      Add Midground <br>
+      Add BGM & SFX</td>
  </tr>
  <tr>
-  <td>1-10-2021</td>
-  <td>0.2</td>
+  <td>21-12-2021</td>
+  <td>1.2</td>
   <td>Andreas Setiawan</td>
-  <td>Penambahan fitur cloud save dan analytics menggunakan Firebase</td>
+  <td>Gameplay background asset change <br>
+      Prologue bug fix <br>
+      New environtment asset <br>
+      UI bug fix</td>
+ </tr>
+<tr>
+  <td>22-12-2021</td>
+  <td>1.3</td>
+  <td>Andreas Setiawan</td>
+  <td>Add dash & jump to UI button</td>
+ </tr>
+<tr>
+  <td>23-12-2021</td>
+  <td>1.4</td>
+  <td>Andreas Setiawan</td>
+  <td>Add Pause Menu <br>
+      Enemy AI change to patrolling</td>
+ </tr>
+<tr>
+  <td>24-12-2021</td>
+  <td>1.5</td>
+  <td>Andreas Setiawan</td>
+  <td>Enemies positioning <br>
+      Add Stage Clear Menu</td>
+ </tr>
+<tr>
+  <td>3-1-2022</td>
+  <td>1.6</td>
+  <td>Andreas Setiawan</td>
+  <td>Gameplay Polishing <br>
+      Minor bug fix <br>
+      Add Health Orb <br>
+      Add Boss Fight <br></td>
+ </tr>
+<tr>
+  <td>4-1-2022</td>
+  <td>1.7</td>
+  <td>Andreas Setiawan</td>
+  <td>Add Credits <br>
+      New dash button </td>
+ </tr>
+<tr>
+  <td>6-1-2022</td>
+  <td>1.8</td>
+  <td>Andreas Setiawan</td>
+  <td>Add blood effect <br>
+      UI polish <br>
+      Harder Boss Fight <br>
+      Add Prologue indicator <br>
+      New Boss Health Bar </td>
+ </tr>
+<tr>
+  <td>6-1-2022</td>
+  <td>1.9</td>
+  <td>Andreas Setiawan</td>
+  <td>New Credit Animation <br>
+      Add Stage Clear Animation <br>
+      Main Character sprite change </td>
+ </tr>
+<tr>
+  <td>7-1-2022</td>
+  <td>2.0</td>
+  <td>Andreas Setiawan</td>
+  <td>Minor Bug Fix </td>
+ </tr>
+<tr>
+  <td>10-1-2022</td>
+  <td>2.1</td>
+  <td>Andreas Setiawan</td>
+  <td>Add Select Stage  <br>
+      Add hit effect <br>
+      Minor bug fix <br>
+      UI polish <br>
+      Finishing</td>
  </tr>
 </table>
 
