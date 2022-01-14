@@ -132,19 +132,19 @@
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#61-saveload-user-progress-local--cloud-module">6.1 Save/Load User Progress (Local & Cloud) Module</a><br>
 
 ## 1. Introduction
-Incremental Game adalah clicker game dimana player mengklik koin yang terdapat dalam gameplay untuk mendapatkan gold yang dapat digunakan untuk mengupgrade resources yang ada. Jumlah gold yang didapat meningkat sesuai dengan jenis resource yang diupgrade. Game ini menggunakan script time yang membuat gold bertambah setiap detiknya. Progress permainan secara otomatis tersimpan dalam penyimpanan lokal maupun cloud dan player bisa memilih untuk load progress dari penyimpanan lokal maupun cloud.
+Revenge Of Hero adalah game side scrolling dengan action battle supernatural yang berlatar belakang seorang hero menjadi anti hero karena dikhianati dunia yang sudah dilindunginya lalu hero itu ingin balas dendam terhadap seseorang yang mengkhianatinya. Revenge Of Hero memiliki story alur cerita yang menarik dengan visual fantasy dan Anime dimana sebagai player kita akan mengikuti story mengalahkan musuh - musuh dan boss.
 
 ### 1.1 Purpose & Objective
-Incremental Game ditargetkan bagi para penggemar clicker game untuk dimainkan di waktu senggang mereka. Tujuan utama dari game ini adalah mengumpulkan gold sebanyak banyaknya untuk mengupgrade resource yang ada. Pemain menklik koin yang terdapat dalam gameplay untuk mendapatakan gold yang digunakan untuk mengupgrade resource yang ada. Semakin tinggi level resource, semakin besar jumlah gold yang didapat tiap klik dan tiap detiknya.
+Revenge Of Hero ditargetkan bagi para penggemar game 2D Side Scrolling khususnya pengguna Android untuk dimainkan di waktu senggang mereka. Tujuan utama dari game ini adalah mengalahkan musuh di setiap stagenya dan melawan Boss di stage terakhir.
 
 ### 1.2 Project Scope
 Fitur - fitur yang terdapat dalam game ini antara lain:
-* Menambahkan gold per klik
+* Beautiful Environtment
 * Background music
 * Sound Effect
-* Mengupgrade resource
-* Menambahkan gold per detik
-* Load/save progress (Local & Cloud)
+* UI yang simple
+* Combat yang menegangkan
+* Boss fight
 
 ## 2. Technical Overview
 ### 2.1 Target System Requirements
