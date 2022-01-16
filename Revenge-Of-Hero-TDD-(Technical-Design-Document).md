@@ -129,7 +129,7 @@
 &emsp;<a href="https://github.com/Andre17190177/Revenge-Of-Hero-Project/wiki/Revenge-Of-Hero-TDD-(Technical-Design-Document)#51-google-drive">5.1 Google Drive</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Revenge-Of-Hero-Project/wiki/Revenge-Of-Hero-TDD-(Technical-Design-Document)#52-github">5.2 Github</a><br>
 <a href="https://github.com/Andre17190177/Revenge-Of-Hero-Project/wiki/Revenge-Of-Hero-TDD-(Technical-Design-Document)#6-reusable-codes">6. Reusable Code</a><br>
-&emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#61-saveload-user-progress-local--cloud-module">6.1 Save/Load User Progress (Local & Cloud) Module</a><br>
+&emsp;<a href="https://github.com/Andre17190177/Revenge-Of-Hero-Project/wiki/Revenge-Of-Hero-TDD-(Technical-Design-Document)#61-touch-control">6.1 Touch Control Module</a><br>
 
 ## 1. Introduction
 Revenge Of Hero adalah game side scrolling dengan action battle supernatural yang berlatar belakang seorang hero menjadi anti hero karena dikhianati dunia yang sudah dilindunginya lalu hero itu ingin balas dendam terhadap seseorang yang mengkhianatinya. Revenge Of Hero memiliki story alur cerita yang menarik dengan visual fantasy dan Anime dimana sebagai player kita akan mengikuti story mengalahkan musuh - musuh dan boss.
